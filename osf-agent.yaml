@@ -1,0 +1,5 @@
+name: OEE Optimizer
+description: "OEE-Optimierung — 4 Spezialisten, Moderator-Diskussion, Debatte, Action Plan"
+icon: "\U0001F4CA"
+entry: src/main.ts
+timeout: 600
